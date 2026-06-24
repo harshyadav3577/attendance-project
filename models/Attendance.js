@@ -2,11 +2,13 @@ const mongoose = require("mongoose");
 
 const attendanceSchema = new mongoose.Schema({
   roomId: {
-    type: String,
+    type: mongoose.Schema.Types.ObjectId,
+    ref: "Room",
     required: true,
   },
   userId: {
-    type: String,
+    type: mongoose.Schema.Types.ObjectId,
+    ref: "User",
     required: true,
   },
   joinTime: {

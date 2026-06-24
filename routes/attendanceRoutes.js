@@ -18,7 +18,7 @@ router.post(
 
 router.get(
   "/api/v1/rooms/:roomId/attendance",
-  attendanceController.getAttendance
+  attendanceController.getAttendanceRoster
 );
 
 module.exports = router;
